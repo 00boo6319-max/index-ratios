@@ -1,102 +1,102 @@
 {
-  "generatedAt": "2026-12-02T11:41:27+00:00",
+  "generatedAt": "2026-12-03T15:45:24+00:00",
   "ratios": {
     "91282CGW5": {
       "cusip": "91282CGW5",
-      "indexRatio": 1.12338,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.12344,
+      "indexDate": "2026-12-03",
       "baseCpi": 299.94966,
       "source": "calculated from CPI-U"
     },
     "91282CKL4": {
       "cusip": "91282CKL4",
-      "indexRatio": 1.0894,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.08946,
+      "indexDate": "2026-12-03",
       "baseCpi": 309.30687,
       "source": "calculated from CPI-U"
     },
     "912828Z37": {
       "cusip": "912828Z37",
-      "indexRatio": 1.30968,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.30975,
+      "indexDate": "2026-12-03",
       "baseCpi": 257.28299,
       "source": "calculated from CPI-U"
     },
     "91282CNB3": {
       "cusip": "91282CNB3",
-      "indexRatio": 1.05852,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.05857,
+      "indexDate": "2026-12-03",
       "baseCpi": 318.3307,
       "source": "calculated from CPI-U"
     },
     "91282CBF7": {
       "cusip": "91282CBF7",
-      "indexRatio": 1.29442,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.29449,
+      "indexDate": "2026-12-03",
       "baseCpi": 260.31701,
       "source": "calculated from CPI-U"
     },
     "91282CCM1": {
       "cusip": "91282CCM1",
-      "indexRatio": 1.25721,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.25728,
+      "indexDate": "2026-12-03",
       "baseCpi": 268.0215,
       "source": "calculated from CPI-U"
     },
     "91282CDX6": {
       "cusip": "91282CDX6",
-      "indexRatio": 1.21556,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.21563,
+      "indexDate": "2026-12-03",
       "baseCpi": 277.20326,
       "source": "calculated from CPI-U"
     },
     "91282CEZ0": {
       "cusip": "91282CEZ0",
-      "indexRatio": 1.15974,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.1598,
+      "indexDate": "2026-12-03",
       "baseCpi": 290.54757,
       "source": "calculated from CPI-U"
     },
     "91282CGK1": {
       "cusip": "91282CGK1",
-      "indexRatio": 1.1312,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.13126,
+      "indexDate": "2026-12-03",
       "baseCpi": 297.87647,
       "source": "calculated from CPI-U"
     },
     "91282CHP9": {
       "cusip": "91282CHP9",
-      "indexRatio": 1.10948,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.10954,
+      "indexDate": "2026-12-03",
       "baseCpi": 303.7087,
       "source": "calculated from CPI-U"
     },
     "91282CJY8": {
       "cusip": "91282CJY8",
-      "indexRatio": 1.09619,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.09625,
+      "indexDate": "2026-12-03",
       "baseCpi": 307.39071,
       "source": "calculated from CPI-U"
     },
     "91282CLE9": {
       "cusip": "91282CLE9",
-      "indexRatio": 1.07386,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.07392,
+      "indexDate": "2026-12-03",
       "baseCpi": 313.78188,
       "source": "calculated from CPI-U"
     },
     "91282CML2": {
       "cusip": "91282CML2",
-      "indexRatio": 1.06772,
-      "indexDate": "2026-12-02",
+      "indexRatio": 1.06777,
+      "indexDate": "2026-12-03",
       "baseCpi": 315.5881,
       "source": "calculated from CPI-U"
     }
   },
   "inflation": {
-    "breakeven5y": 2.17,
-    "breakeven10y": 2.15,
-    "asOf": "2026-11-30",
+    "breakeven5y": 2.19,
+    "breakeven10y": 2.16,
+    "asOf": "2026-12-02",
     "source": "FRED T5YIE / T10YIE"
   }
 }
